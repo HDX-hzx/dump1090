@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/dump1090.dir/dump1090.c.o CMakeFiles/dump1090.dir/tx_async.c.o CMakeFiles/dump1090.dir/tx_worker.c.o CMakeFiles/dump1090.dir/lifecycle.c.o CMakeFiles/dump1090.dir/tx_iq.c.o CMakeFiles/dump1090.dir/anet.c.o -o dump1090  -lm /usr/lib/x86_64-linux-gnu/librtlsdr.so /usr/lib/x86_64-linux-gnu/libuhd.so 

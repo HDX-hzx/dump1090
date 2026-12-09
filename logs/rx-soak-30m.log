@@ -1,0 +1,76 @@
+[INFO] [UHD] linux; GNU C++ version 13.3.0; Boost_108300; UHD_4.10.0.0-0ubuntu1~noble1
+[INFO] [B200] Detected Device: B210
+[INFO] [B200] Operating over USB 3.
+[INFO] [B200] Initialize CODEC control...
+[INFO] [B200] Initialize Radio control...
+[INFO] [B200] Performing register loopback test... 
+[INFO] [B200] Register loopback test passed
+[INFO] [B200] Performing register loopback test... 
+[INFO] [B200] Register loopback test passed
+[INFO] [B200] Setting master clock rate selection to 'automatic'.
+[INFO] [B200] Asking for clock rate 16.000000 MHz... 
+[INFO] [B200] Actually got clock rate 16.000000 MHz.
+[INFO] [B200] Asking for clock rate 32.000000 MHz... 
+[INFO] [B200] Actually got clock rate 32.000000 MHz.
+UHD RX: channel=0 antenna=RX2 rate=2000000 S/s frequency=1090000000 Hz bandwidth=2000000 Hz gain=60.0 dB
+UHD RX stats: elapsed=30.0 s samples=59688360 rate=1.990 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=60.0 s samples=119888760 rate=2.007 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=90.0 s samples=179903520 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=120.0 s samples=239901960 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=150.0 s samples=299861640 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=180.0 s samples=359807040 rate=1.998 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=210.0 s samples=419762640 rate=1.998 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=240.0 s samples=479665200 rate=1.997 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=270.0 s samples=539655480 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=300.0 s samples=600012960 rate=2.012 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=330.0 s samples=659831880 rate=1.994 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=360.0 s samples=719814000 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=390.0 s samples=779790000 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=420.0 s samples=839817000 rate=2.001 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=450.0 s samples=899831760 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=480.0 s samples=959828160 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=510.0 s samples=1019818440 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=540.0 s samples=1079786280 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=570.0 s samples=1139737800 rate=1.998 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=600.0 s samples=1199699520 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=630.0 s samples=1259667360 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=660.0 s samples=1319641320 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=690.0 s samples=1379617320 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=720.0 s samples=1439595360 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=750.0 s samples=1499573400 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=780.0 s samples=1559553480 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=810.0 s samples=1619533560 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=840.0 s samples=1679513640 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=870.0 s samples=1739493720 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=900.0 s samples=1799473800 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=930.0 s samples=1859882280 rate=2.014 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=960.0 s samples=1920147960 rate=2.009 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=990.0 s samples=1980028080 rate=1.996 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1020.0 s samples=2039826600 rate=1.993 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1050.0 s samples=2099849520 rate=2.001 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1080.0 s samples=2159843880 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1110.0 s samples=2219662800 rate=1.994 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1140.0 s samples=2279806080 rate=2.005 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1170.0 s samples=2339984040 rate=2.006 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1200.0 s samples=2400019200 rate=2.001 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1230.0 s samples=2459893200 rate=1.996 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1260.0 s samples=2520393480 rate=2.017 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1290.0 s samples=2579943120 rate=1.985 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1320.0 s samples=2639823240 rate=1.996 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1350.0 s samples=2699778840 rate=1.998 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1380.0 s samples=2759801760 rate=2.001 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1410.0 s samples=2819853240 rate=2.002 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1440.0 s samples=2879896560 rate=2.001 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1470.0 s samples=2940039840 rate=2.005 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1500.0 s samples=3000087240 rate=2.002 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1530.0 s samples=3059763360 rate=1.989 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1560.0 s samples=3119820960 rate=2.002 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1590.0 s samples=3179825520 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1620.0 s samples=3239811720 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1650.0 s samples=3299797920 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1680.0 s samples=3359786160 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1710.0 s samples=3419776440 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1740.0 s samples=3479768760 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=1770.0 s samples=3539761080 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX summary: elapsed=1797.9 s samples=3595485720 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD decode summary: valid-preambles=13843 demodulated=1640 good-crc=1533 corrected=62 usable=1595

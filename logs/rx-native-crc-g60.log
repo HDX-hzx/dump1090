@@ -1,0 +1,28 @@
+[INFO] [UHD] linux; GNU C++ version 13.3.0; Boost_108300; UHD_4.10.0.0-0ubuntu1~noble1
+[INFO] [B200] Detected Device: B210
+[INFO] [B200] Operating over USB 3.
+[INFO] [B200] Initialize CODEC control...
+[INFO] [B200] Initialize Radio control...
+[INFO] [B200] Performing register loopback test... 
+[INFO] [B200] Register loopback test passed
+[INFO] [B200] Performing register loopback test... 
+[INFO] [B200] Register loopback test passed
+[INFO] [B200] Setting master clock rate selection to 'automatic'.
+[INFO] [B200] Asking for clock rate 16.000000 MHz... 
+[INFO] [B200] Actually got clock rate 16.000000 MHz.
+[INFO] [B200] Asking for clock rate 32.000000 MHz... 
+[INFO] [B200] Actually got clock rate 32.000000 MHz.
+UHD RX: channel=0 antenna=RX2 rate=2000000 S/s frequency=1090000000 Hz bandwidth=2000000 Hz gain=60.0 dB
+UHD RX stats: elapsed=10.0 s samples=20004240 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=20.0 s samples=40008480 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=30.0 s samples=60012720 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=40.0 s samples=80016960 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=50.0 s samples=100021200 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=60.0 s samples=120023400 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=70.0 s samples=140027640 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=80.0 s samples=160031880 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=90.0 s samples=180036120 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=100.0 s samples=200038320 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX stats: elapsed=110.0 s samples=220042560 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD RX summary: elapsed=117.9 s samples=235834200 rate=2.000 MS/s overflows=0 timeouts=0 dropped-blocks=0
+UHD decode summary: valid-preambles=1567 demodulated=504 good-crc=495 corrected=0 usable=495

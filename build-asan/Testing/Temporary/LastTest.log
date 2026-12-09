@@ -1,0 +1,153 @@
+Start testing: Oct 29 18:06 CST
+----------------------------------------------------------
+1/7 Testing: tx_async_classification
+1/7 Test: tx_async_classification
+Command: "/home/hdx/e304/dump1090-master/build-asan/test_tx_async"
+Directory: /home/hdx/e304/dump1090-master/build-asan
+"tx_async_classification" start time: Oct 29 18:06 CST
+Output:
+----------------------------------------------------------
+TX async metadata classification tests passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"tx_async_classification" end time: Oct 29 18:06 CST
+"tx_async_classification" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/7 Testing: lifecycle_simulation
+2/7 Test: lifecycle_simulation
+Command: "/home/hdx/e304/dump1090-master/build-asan/test_lifecycle"
+Directory: /home/hdx/e304/dump1090-master/build-asan
+"lifecycle_simulation" start time: Oct 29 18:06 CST
+Output:
+----------------------------------------------------------
+UHD TX aborted after 3 consecutive send timeouts.
+Lifecycle and mocked TX worker tests passed
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"lifecycle_simulation" end time: Oct 29 18:06 CST
+"lifecycle_simulation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/7 Testing: tx_iq_file_conversion
+3/7 Test: tx_iq_file_conversion
+Command: "/home/hdx/e304/dump1090-master/build-asan/test_tx_iq"
+Directory: /home/hdx/e304/dump1090-master/build-asan
+"tx_iq_file_conversion" start time: Oct 29 18:06 CST
+Output:
+----------------------------------------------------------
+TX IQ file and conversion tests passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"tx_iq_file_conversion" end time: Oct 29 18:06 CST
+"tx_iq_file_conversion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/7 Testing: tx_worker_iq_mock_backend
+4/7 Test: tx_worker_iq_mock_backend
+Command: "/home/hdx/e304/dump1090-master/build-asan/test_tx_worker_iq"
+Directory: /home/hdx/e304/dump1090-master/build-asan
+"tx_worker_iq_mock_backend" start time: Oct 29 18:06 CST
+Output:
+----------------------------------------------------------
+Invalid FILE_IQ source or burst sample count mismatch.
+UHD TX aborted after 3 consecutive send timeouts.
+TX source to Mock Backend integration tests passed
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"tx_worker_iq_mock_backend" end time: Oct 29 18:06 CST
+"tx_worker_iq_mock_backend" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/7 Testing: tx_iq_software_loopback
+5/7 Test: tx_iq_software_loopback
+Command: "/home/hdx/e304/dump1090-master/build-asan/test_tx_iq_loopback" "/home/hdx/e304/dump1090-master/../ADSB-Out-master/Samples.iq8s" "/home/hdx/e304/dump1090-master/build-asan/dump1090"
+Directory: /home/hdx/e304/dump1090-master/build-asan
+"tx_iq_software_loopback" start time: Oct 29 18:06 CST
+Output:
+----------------------------------------------------------
+TX IQ software loopback passed: samples=2048 messages=2 good-crc=2 corrected=0
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"tx_iq_software_loopback" end time: Oct 29 18:06 CST
+"tx_iq_software_loopback" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/7 Testing: signal_shutdown
+6/7 Test: signal_shutdown
+Command: "/home/hdx/e304/dump1090-master/build-asan/test_signals"
+Directory: /home/hdx/e304/dump1090-master/build-asan
+"signal_shutdown" start time: Oct 29 18:06 CST
+Output:
+----------------------------------------------------------
+Net-only mode, no SDR device or file open.
+Shutdown reason: SIGINT
+RX thread status: not-started
+TX thread status: disabled
+RX summary: backend=net-only usable=0
+Net-only mode, no SDR device or file open.
+Shutdown reason: SIGTERM
+RX thread status: not-started
+TX thread status: disabled
+RX summary: backend=net-only usable=0
+TX FILE_IQ loaded for mock/offline use: samples=1; no TX burst started.
+Net-only mode, no SDR device or file open.
+Shutdown reason: SIGINT
+RX thread status: not-started
+TX thread status: disabled
+RX summary: backend=net-only usable=0
+TX FILE_IQ loaded for mock/offline use: samples=1; no TX burst started.
+Net-only mode, no SDR device or file open.
+Shutdown reason: SIGTERM
+RX thread status: not-started
+TX thread status: disabled
+RX summary: backend=net-only usable=0
+SIGINT/SIGTERM and FILE_IQ no-auto-start tests passed
+<end of output>
+Test time =   1.21 sec
+----------------------------------------------------------
+Test Passed.
+"signal_shutdown" end time: Oct 29 18:06 CST
+"signal_shutdown" time elapsed: 00:00:01
+----------------------------------------------------------
+
+7/7 Testing: decode_sample
+7/7 Test: decode_sample
+Command: "/home/hdx/e304/dump1090-master/build-asan/dump1090" "--ifile" "/home/hdx/e304/dump1090-master/testfiles/modes1.bin" "--stats"
+Directory: /home/hdx/e304/dump1090-master/build-asan
+"decode_sample" start time: Oct 29 18:06 CST
+Output:
+----------------------------------------------------------
+Shutdown reason: file-eof
+RX thread status: stopped
+TX thread status: disabled
+RX summary: backend=file usable=217
+415 valid preambles
+216 demodulated again after phase correction
+407 demodulated with zero errors
+211 with good crc
+196 with bad crc
+6 errors corrected
+12 single bit errors
+0 two bits errors
+217 total usable messages
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Pass Reason:
+Required regular expression found. Regex=[217 total usable messages]
+"decode_sample" end time: Oct 29 18:06 CST
+"decode_sample" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 29 18:06 CST

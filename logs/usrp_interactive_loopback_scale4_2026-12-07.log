@@ -1,0 +1,68 @@
+
+----- Device initialization -----
+[INFO] [UHD] linux; GNU C++ version 13.3.0; Boost_108300; UHD_4.10.0.0-0ubuntu1~noble1
+[INFO] [B200] Detected Device: B210
+[INFO] [B200] Operating over USB 3.
+[INFO] [B200] Initialize CODEC control...
+[INFO] [B200] Initialize Radio control...
+[INFO] [B200] Performing register loopback test... 
+[INFO] [B200] Register loopback test passed
+[INFO] [B200] Performing register loopback test... 
+[INFO] [B200] Register loopback test passed
+[INFO] [B200] Setting master clock rate selection to 'automatic'.
+[INFO] [B200] Asking for clock rate 16.000000 MHz... 
+[INFO] [B200] Actually got clock rate 16.000000 MHz.
+[INFO] [B200] Asking for clock rate 32.000000 MHz... 
+[INFO] [B200] Actually got clock rate 32.000000 MHz.
+UHD RX: channel=1 antenna=RX2 rate=2000000 S/s frequency=1090000000 Hz bandwidth=2000000 Hz gain=50.0 dB digital-scale=4
+UHD RX port: channel=1 subdev-order=A:A A:B antenna=RX2 physical=RXB
+UHD TX configured for interactive queue: channel=1 antenna=TX/RX rate=4000000 S/s frequency=1090000000 Hz bandwidth=5000000 Hz gain=30.0 dB
+UHD TX port: channel=1 subdev-order=A:A A:B antenna=TX/RX physical=TRXB
+Local RX verification requires the selected TX/RX port to feed the selected RX2 port through suitable attenuation; separate antennas do not guarantee a matching RX frame.
+ADS-B TX console armed: interpolation=2 repeat=100 IQ-dir=/tmp/dump1090-rf-check-iq
+
+----- Input -----
+ADS-B interactive TX ready. RX remains active while you enter messages.
+Enter 'help' for formats, 'quit' for orderly shutdown, or press Ctrl+C.
+adsb-tx> ICAO (6 hex digits; help/quit): adsb-tx> type (1=position, 2=identification, 3=raw DF17): adsb-tx> latitude [-90..90]: adsb-tx> longitude [-180..180]: adsb-tx> barometric altitude ft [-1000..50175, step 25]: 
+[TX] UHD TX task #1 starting: position ICAO=ABCDEF frames=2 samples=409600 IQ=/tmp/dump1090-rf-check-iq/000001_ABCDEF_position.iq8s
+[TX] UHD TX task #1 complete: result=ok
+UHD TX summary: requested-samples=409600 sent-samples=409600 partial-sends=0 timeouts=0
+UHD TX async summary: underflows=0 sequence-errors=0 time-errors=0 burst-acks=1 unknown-events=0 async-errors=0
+
+----- TX -----
+[TX generated #1] type=position ICAO=ABCDEF
+  frame[0]=*8DABCDEF5837803A064BB8C7D437;
+  frame[1]=*8DABCDEF58378416EFFAF7D72697;
+  IQ=/tmp/dump1090-rf-check-iq/000001_ABCDEF_position.iq8s samples=409600 interpolation=2 repeat=100
+  queued=yes
+
+----- RX task #1 -----
+[RX valid ADS-B]
+  Even HEX: *8DABCDEF5837803A064BB8C7D437;
+  Odd HEX: *8DABCDEF58378416EFFAF7D72697;
+CRC: 000000 (ok)
+DF 17: ADS-B message.
+  Capability     : 5 (Level 2+3+4 (DF0,4,5,11,20,21,24,code7 - is on airborne))
+  ICAO Address   : abcdef
+  Extended Squitter  Type: 11
+  Extended Squitter  Sub : 0
+  Extended Squitter  Name: Airborne Position (Baro Altitude)
+    F flag   : odd
+    T flag   : non-UTC
+    Altitude : 10000 feet
+    Latitude : 12.34002 deg
+    Longitude: 56.77999 deg
+  RX copies: even=54 odd=56 (TX samples accepted by UHD)
+----- Input -----
+adsb-tx> ICAO (6 hex digits; help/quit): UHD RX summary: elapsed=0.5 s samples=1052640 rate=1.999 MS/s overflows=0 timeouts=0 dropped-blocks=0 peak-sc16=940 clipped-components=0
+UHD decode summary: valid-preambles=200 demodulated=186 good-crc=186 corrected=0 usable=186
+Shutdown reason: normal
+RX thread status: stopped
+TX thread status: stopped
+RX summary: backend=uhd samples=1052640 overflows=0 timeouts=0 dropped-blocks=0 usable=186
+UHD TX summary: requested-samples=409600 sent-samples=409600 partial-sends=0 timeouts=0
+UHD TX async summary: underflows=0 sequence-errors=0 time-errors=0 burst-acks=1 unknown-events=0 async-errors=0
+TX interactive summary: completed-tasks=1 pending-tasks=0 IQ-directory=/tmp/dump1090-rf-check-iq
+
+ADS-B interactive TX shutdown requested.

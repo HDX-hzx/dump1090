@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="dump1090-master" targetName="test" />
+      <config projectName="dump1090-master" targetName="test_lifecycle" />
+      <config projectName="dump1090-master" targetName="test_tx_async" />
+      <config projectName="dump1090-master" targetName="test_tx_iq" />
+      <config projectName="dump1090-master" targetName="adsb_mock" />
+      <config projectName="dump1090-master" targetName="test_rx_group" />
+      <config projectName="dump1090-master" targetName="test_mock_console" />
+      <config projectName="dump1090-master" targetName="all" />
+      <config projectName="dump1090-master" targetName="test_tx_worker_iq" />
+      <config projectName="dump1090-master" targetName="dump1090" />
+      <config projectName="dump1090-master" targetName="test_adsb_tx" />
+      <config projectName="dump1090-master" targetName="test_signals" />
+      <config projectName="dump1090-master" targetName="test_interactive_tx" />
+      <config projectName="dump1090-master" targetName="test_tx_queue" />
+      <config projectName="dump1090-master" targetName="test_position_decode" />
+      <config projectName="dump1090-master" targetName="test_tx_iq_loopback" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="58259f02-607a-4171-8a55-50c607221e2b" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="pwRouGMu" />
+  </component>
+  <component name="MakefileLocalSettings">
+    <option name="availableProjects">
+      <map>
+        <entry>
+          <key>
+            <ExternalProjectPojo>
+              <option name="name" value="dump1090-master" />
+              <option name="path" value="$PROJECT_DIR$" />
+            </ExternalProjectPojo>
+          </key>
+          <value>
+            <list>
+              <ExternalProjectPojo>
+                <option name="name" value="dump1090-master" />
+                <option name="path" value="$PROJECT_DIR$" />
+              </ExternalProjectPojo>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="projectSyncType">
+      <map>
+        <entry key="$PROJECT_DIR$" value="RE_IMPORT" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="1.4" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3KOWyWbQ2Fre63qBrPzqjul1RH2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Native Application.all.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;he&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/hdx/e304/dump1090-master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Native Application.all">
+    <configuration name="adsb_mock" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="adsb_mock" CONFIG_NAME="adsb_mock" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="adsb_mock">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="all" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="all" CONFIG_NAME="all" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="all">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="dump1090" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="dump1090" CONFIG_NAME="dump1090" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="dump1090">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test" CONFIG_NAME="test" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_adsb_tx" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_adsb_tx" CONFIG_NAME="test_adsb_tx" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_adsb_tx">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_interactive_tx" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_interactive_tx" CONFIG_NAME="test_interactive_tx" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_interactive_tx">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_lifecycle" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_lifecycle" CONFIG_NAME="test_lifecycle" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_lifecycle">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_mock_console" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_mock_console" CONFIG_NAME="test_mock_console" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_mock_console">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_position_decode" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_position_decode" CONFIG_NAME="test_position_decode" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_position_decode">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_rx_group" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_rx_group" CONFIG_NAME="test_rx_group" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_rx_group">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_signals" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_signals" CONFIG_NAME="test_signals" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_signals">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_tx_async" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_tx_async" CONFIG_NAME="test_tx_async" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_tx_async">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_tx_iq" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_tx_iq" CONFIG_NAME="test_tx_iq" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_tx_iq">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_tx_iq_loopback" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_tx_iq_loopback" CONFIG_NAME="test_tx_iq_loopback" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_tx_iq_loopback">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_tx_queue" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_tx_queue" CONFIG_NAME="test_tx_queue" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_tx_queue">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test_tx_worker_iq" type="CLionNativeAppRunConfigurationType" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="dump1090-master" TARGET_NAME="test_tx_worker_iq" CONFIG_NAME="test_tx_worker_iq" version="1" RUN_TARGET_PROJECT_NAME="dump1090-master" RUN_TARGET_NAME="test_tx_worker_iq">
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Native Application.adsb_mock" />
+      <item itemvalue="Native Application.all" />
+      <item itemvalue="Native Application.dump1090" />
+      <item itemvalue="Native Application.test" />
+      <item itemvalue="Native Application.test_adsb_tx" />
+      <item itemvalue="Native Application.test_interactive_tx" />
+      <item itemvalue="Native Application.test_lifecycle" />
+      <item itemvalue="Native Application.test_mock_console" />
+      <item itemvalue="Native Application.test_position_decode" />
+      <item itemvalue="Native Application.test_rx_group" />
+      <item itemvalue="Native Application.test_signals" />
+      <item itemvalue="Native Application.test_tx_async" />
+      <item itemvalue="Native Application.test_tx_iq" />
+      <item itemvalue="Native Application.test_tx_iq_loopback" />
+      <item itemvalue="Native Application.test_tx_queue" />
+      <item itemvalue="Native Application.test_tx_worker_iq" />
+    </list>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="58259f02-607a-4171-8a55-50c607221e2b" name="Changes" comment="" />
+      <created>1791429350074</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1791429350074</updated>
+      <workItem from="1791429351741" duration="1449000" />
+      <workItem from="1791446719817" duration="1459000" />
+      <workItem from="1791450959462" duration="600000" />
+      <workItem from="1791706090696" duration="1826000" />
+      <workItem from="1791790710416" duration="5737000" />
+      <workItem from="1791880445906" duration="5844000" />
+      <workItem from="1792046706867" duration="8874000" />
+      <workItem from="1792137959499" duration="11343000" />
+      <workItem from="1792395300382" duration="10334000" />
+      <workItem from="1792569363200" duration="7061000" />
+      <workItem from="1792656170023" duration="1677000" />
+      <workItem from="1793089006970" duration="6551000" />
+      <workItem from="1793261994313" duration="9570000" />
+      <workItem from="1793344882952" duration="6126000" />
+      <workItem from="1795087200973" duration="3458000" />
+      <workItem from="1795163088130" duration="4878000" />
+      <workItem from="1796282659802" duration="7893000" />
+      <workItem from="1796369380958" duration="7404000" />
+      <workItem from="1796630771648" duration="10185000" />
+      <workItem from="1796718898342" duration="5732000" />
+      <workItem from="1796801886401" duration="6316000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/test_lifecycle.dir/test_lifecycle.c.o CMakeFiles/test_lifecycle.dir/tx_worker.c.o CMakeFiles/test_lifecycle.dir/lifecycle.c.o -o test_lifecycle  /usr/lib/x86_64-linux-gnu/libuhd.so 

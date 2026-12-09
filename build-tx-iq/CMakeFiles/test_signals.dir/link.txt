@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/test_signals.dir/test_signals.c.o -o test_signals 
